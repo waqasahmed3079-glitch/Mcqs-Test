@@ -1,1 +1,15 @@
-
+{
+  "name": "MCQs Test",
+  "short_name": "MCQs Test",
+  "start_url": "index1.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "file_00000000f1688211bff5ecbdcbdcc9f4.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
