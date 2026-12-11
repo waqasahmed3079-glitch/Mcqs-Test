@@ -1,11 +1,10 @@
-const CACHE = "mcqs-v2";
+const CACHE = "mcqs-v3";
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches.open(CACHE).then((c) => c.addAll([
       "./",
       "index1.html",
-      "manifest.json",
-      "file_00000000f1688211a9a67697caa655a3.png"
+      "manifest.json"
     ]))
   );
   self.skipWaiting();
